@@ -13,20 +13,12 @@
 
 ## Impact in numbers
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/impact-mobile-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/impact-mobile-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-desktop-dark.svg" />
-  <img src="./assets/impact-desktop-light.svg" width="100%" alt="Impact in numbers: ~5× faster client onboarding; 1 → 5+ enterprise clients on a shared codebase; ~50% shorter feature delivery cycles; ~40% less per-client customization; ~65% fewer failed recordings; ~70% test coverage with Jest and Cypress" />
-</picture>
+| **~5×** | **1 → 5+** |
+| :-- | :-- |
+| faster client onboarding | enterprise clients on a shared codebase |
 
-<details>
-<summary>Impact metrics as text</summary>
-
-- **Hivepower:** ~5× faster client onboarding · 1 → 5+ enterprise clients on a shared codebase · ~50% shorter feature delivery cycles · ~40% less per-client customization
+- **Hivepower:** ~50% shorter feature delivery cycles · ~40% less per-client customization
 - **ClearMix:** ~65% fewer failed recordings · ~70% test coverage with Jest and Cypress
-
-</details>
 
 ## Selected work
 
@@ -60,23 +52,20 @@ Designed and built my personal site: an underwater visual identity, interactive 
 
 ## Technical expertise
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-desktop-dark.svg" />
-  <img src="./assets/stack-desktop-light.svg" width="100%" alt="Technical expertise, with core skills highlighted. Frontend & Architecture: React, TypeScript, Next.js, Nx, Ionic, Capacitor and D3 (core); JavaScript, Tailwind CSS, Material UI, Storybook, Recharts, Visx, i18n, WCAG. Backend & Integrations: Node.js and REST APIs (core); Express, FastAPI, PostgreSQL, Firebase, Supabase. Cloud & Infrastructure: Docker, Kubernetes, Google Cloud Platform, Vercel, CI/CD. Testing & Performance: Jest, Cypress and React rendering optimization (core); Chrome DevTools, browser profiling, lazy loading, bundle size optimization, API caching. AI-assisted Development: Claude Code, GitHub Copilot, AI coding agents." />
-</picture>
+**Frontend & Architecture**\
+**React**, **TypeScript**, **Next.js**, **Nx**, **Ionic**, **Capacitor**, **D3**, JavaScript, Tailwind CSS, Material UI, Storybook, Recharts, Visx, i18n, WCAG
 
-<details>
-<summary>Technical expertise as text (core skills in bold)</summary>
+**Backend & Integrations**\
+**Node.js**, **REST APIs**, Express, FastAPI, PostgreSQL, Firebase, Supabase
 
-- **Frontend & Architecture:** **React**, **TypeScript**, **Next.js**, **Nx**, **Ionic**, **Capacitor**, **D3**, JavaScript, Tailwind CSS, Material UI, Storybook, Recharts, Visx, i18n, WCAG
-- **Backend & Integrations:** **Node.js**, **REST APIs**, Express, FastAPI, PostgreSQL, Firebase, Supabase
-- **Cloud & Infrastructure:** Docker, Kubernetes, Google Cloud Platform, Vercel, CI/CD
-- **Testing & Performance:** **Jest**, **Cypress**, **React rendering optimization**, Chrome DevTools, browser profiling, lazy loading, bundle size optimization, API caching
-- **AI-assisted Development:** Claude Code, GitHub Copilot, AI coding agents
+**Cloud & Infrastructure**\
+Docker, Kubernetes, Google Cloud Platform, Vercel, CI/CD
 
-</details>
+**Testing & Performance**\
+**Jest**, **Cypress**, **React rendering optimization**, Chrome DevTools, browser profiling, lazy loading, bundle size optimization, API caching
+
+**AI-assisted Development**\
+Claude Code, GitHub Copilot, AI coding agents
 
 ## Beyond the code
 
@@ -84,6 +73,6 @@ PADI scuba diving instructor (hence the whale shark), certified ski instructor, 
 
 ## Contact
 
-<a href="https://melina-zellweger.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-portfolio-dark.svg" /><img src="./assets/contact-portfolio-light.svg" height="44" alt="Portfolio (external link)" /></picture></a>
-<a href="https://www.linkedin.com/in/melina-zellweger-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg" /><img src="./assets/contact-linkedin-light.svg" height="44" alt="LinkedIn (external link)" /></picture></a>
-<a href="mailto:zmelina99@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg" /><img src="./assets/contact-email-light.svg" height="44" alt="Email zmelina99@gmail.com" /></picture></a>
+### [Portfolio ↗](https://melina-zellweger.vercel.app/)
+
+[LinkedIn ↗](https://www.linkedin.com/in/melina-zellweger-) · [Email zmelina99@gmail.com](mailto:zmelina99@gmail.com)

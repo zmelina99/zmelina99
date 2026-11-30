@@ -1,9 +1,0 @@
-{
- "_note": "Text widths in px, measured in Chrome (macOS) with the font stacks in theme.mjs: figures at 500 78px serif, labels at 27px sans (line 1 weight 500, line 2 weight 400). Scaled by the generator. Used as SVG textLength so fallback fonts cannot overflow cards.",
- "~5×": 173.33, "faster client": 139.6, "onboarding": 132.32,
- "1 → 5+": 273.08, "enterprise clients": 205.59, "on a shared codebase": 254.84,
- "~50%": 220.37, "shorter feature": 175.84, "delivery cycles": 170.67,
- "~40%": 220.37, "less per-client": 169.65, "customization": 162.85,
- "~65%": 220.37, "fewer failed": 137.62, "recordings": 122.87,
- "~70%": 220.37, "test coverage": 161.57, "Jest · Cypress": 163.08
-}
