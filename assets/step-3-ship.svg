@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-label="A release marker on a monitoring chart, with the line stable after release">
+<title>A release marker on a monitoring chart, with the line stable after release</title>
+<rect x="1.5" y="1.5" width="477" height="357" rx="26" fill="#0E2742" stroke="#BFE9EC" stroke-opacity=".28" stroke-width="3"/>
+
+<rect x="40" y="58" width="400" height="258" rx="16" fill="#12304F" stroke="#BFE9EC" stroke-opacity=".5" stroke-width="3"/>
+<path d="M60 110 H420 M60 160 H420 M60 210 H420 M60 260 H420" stroke="#BFE9EC" stroke-opacity=".14" stroke-width="2"/>
+<path d="M60 292 H420" stroke="#BFE9EC" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+<path d="M240 74 V292" stroke="#E8C98F" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+<path d="M240 214 L262 236 C290 240 320 232 352 236 S400 234 420 236 V292 H240 Z" fill="#7FE0C0" opacity=".14"/>
+<path d="M60 220 L82 168 L102 238 L128 142 L150 236 L176 120 L200 226 L222 176 L240 212 L262 236 C290 240 320 232 352 236 S400 234 420 236" fill="none" stroke="#7FE0C0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="240" cy="212" r="11" fill="#0B1F33" stroke="#E8C98F" stroke-width="4"/>
+<rect x="176" y="26" width="128" height="44" rx="22" fill="#E8C98F"/>
+<path d="M200 56 l7 -16 l7 16 l-7 -4 z" fill="#0B1F33"/>
+<text x="258" y="55" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#0B1F33">Release</text>
+</svg>

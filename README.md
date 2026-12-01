@@ -1,78 +1,27 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg" />
-  <img src="./assets/banner.svg" width="100%" alt="Illustration of a whale shark swimming through sunlit turquoise water above a coral reef, with the text “Melina Zellweger, Software Engineer: Frontend, Product, Solutions”" />
+  <img src="./assets/banner.svg" width="100%" alt="Melina Zellweger, with a whale shark gliding through sunlit teal water" />
 </picture>
 
-### Software Engineer | Frontend, Product & Solutions Engineering
+## Software & Solutions Engineer
 
-**I turn complex business requirements into scalable, production-ready software.**
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="./assets/step-1-understand.svg" width="100%" alt="A client conversation turning into a project wireframe" /><br />
+      <b>Understand the problem</b>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="./assets/step-2-build.svg" width="100%" alt="A phone and desktop app connected through an API" /><br />
+      <b>Build web & mobile apps</b>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="./assets/step-3-ship.svg" width="100%" alt="A release marker on a monitoring chart, with the line stable after release" /><br />
+      <b>Ship & support</b>
+    </td>
+  </tr>
+</table>
 
-4+ years of experience building enterprise applications, leading frontend architecture and owning technical delivery from discovery to production. I combine hands-on engineering, product thinking and client collaboration, with a growing focus on Forward Deployed Engineering, Implementation Engineering and customer-facing technical solutions.
+**Hive Power** · **1 → 5+ enterprise clients** · **≈5× faster launches**
 
-<sub>Swiss-Argentinian · Based in Switzerland · Open to remote</sub>
-
-## Impact in numbers
-
-| **~5×** | **1 → 5+** |
-| :-- | :-- |
-| faster client onboarding | enterprise clients on a shared codebase |
-
-- **Hivepower:** ~50% shorter feature delivery cycles · ~40% less per-client customization
-- **ClearMix:** ~65% fewer failed recordings · ~70% test coverage with Jest and Cypress
-
-## Selected work
-
-### [Hivepower · Enterprise Energy Platform ↗](https://melina-zellweger.vercel.app/#case-studies)
-
-`Private enterprise codebase` · Full-Stack Engineer (Frontend Lead) · 2023 – 2025
-
-Owned the frontend architecture of a multi-tenant whitelabel platform for web, iOS and Android. Brand themes, feature flags and i18n turned each new enterprise client into configuration instead of a rebuild. Built the real-time energy data visualization system, led performance work and owned production releases.\
-<sub>React · TypeScript · Nx · Ionic · Capacitor · D3 · Recharts · Visx</sub>
-
-### ClearMix · Media & Logistics Platform
-
-`Private enterprise codebase` · Frontend Engineer · 2021 – 2022
-
-Led development of the real-time scheduling and logistics app, helped architect a cloud-synced virtual recording studio and strengthened automated testing across the frontend.\
-<sub>React · Next.js · Google Maps · Jest · Cypress · [Experience on my portfolio ↗](https://melina-zellweger.vercel.app/#experience)</sub>
-
-### [Bilingue.ch · Client Project ↗](https://bilingue-eta.vercel.app/)
-
-`Preview deployment` `Public repository` · Software Engineer & Technical Consultant · 2026 – present
-
-Owned delivery end to end for a language-coaching business: client discovery and requirements, UX/UI design, then a reusable Next.js architecture with German, French and English content, multilingual metadata, sitemaps and technical SEO.\
-<sub>Next.js · TypeScript · Tailwind CSS · [Code ↗](https://github.com/zmelina99/bilingue)</sub>
-
-### [Personal Portfolio ↗](https://melina-zellweger.vercel.app/)
-
-`Production` `Public repository` · Design and development
-
-Designed and built my personal site: an underwater visual identity, interactive depth navigation, case studies and three languages.\
-<sub>Next.js · TypeScript · Tailwind CSS · shadcn/ui · [Code ↗](https://github.com/zmelina99/portfolio)</sub>
-
-## Technical expertise
-
-**Frontend & Architecture**\
-**React**, **TypeScript**, **Next.js**, **Nx**, **Ionic**, **Capacitor**, **D3**, JavaScript, Tailwind CSS, Material UI, Storybook, Recharts, Visx, i18n, WCAG
-
-**Backend & Integrations**\
-**Node.js**, **REST APIs**, Express, FastAPI, PostgreSQL, Firebase, Supabase
-
-**Cloud & Infrastructure**\
-Docker, Kubernetes, Google Cloud Platform, Vercel, CI/CD
-
-**Testing & Performance**\
-**Jest**, **Cypress**, **React rendering optimization**, Chrome DevTools, browser profiling, lazy loading, bundle size optimization, API caching
-
-**AI-assisted Development**\
-Claude Code, GitHub Copilot, AI coding agents
-
-## Beyond the code
-
-PADI scuba diving instructor (hence the whale shark), certified ski instructor, and qualified for the 2026 Swiss National Weightlifting Championship. Teaching divers in three languages, and skiers of every age and level, is where I learned to explain complex things simply.
-
-## Contact
-
-### [Portfolio ↗](https://melina-zellweger.vercel.app/)
-
-[LinkedIn ↗](https://www.linkedin.com/in/melina-zellweger-) · [Email zmelina99@gmail.com](mailto:zmelina99@gmail.com)
+**[Portfolio & case studies ↗](https://melina-zellweger.vercel.app/)** · **[LinkedIn ↗](https://www.linkedin.com/in/melina-zellweger-)**
