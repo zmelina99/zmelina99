@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg" />
-  <img src="./assets/banner.svg" width="100%" alt="Melina Zellweger, with a whale shark gliding through sunlit teal water" />
+  <img src="./assets/banner.png" width="100%" alt="Melina Zellweger, with a whale shark gliding through sunlit teal water" />
 </picture>
 
 ## Software & Solutions Engineer
